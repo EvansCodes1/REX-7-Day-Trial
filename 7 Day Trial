@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rex Coaching - 7 Day Trial</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for a clean, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Applying the Inter font as the default */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000; /* Updated to pure black to match branding */
+        }
+        /* Custom green color from the Rex Coaching logo */
+        .rex-green {
+            color: #94c120;
+        }
+        /* Card hover effect with the updated brand color */
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(148, 193, 32, 0.2); /* Updated glow color */
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <div class="container mx-auto p-6 md:p-12">
+        <!-- Header Section -->
+        <header class="text-center mb-12 flex flex-col items-center">
+            <!-- Updated Rex Coaching Logo -->
+            <img src="https://cdn.prod.website-files.com/65d510d6453e799b0deebc2e/65d53fc6e9d64b47ed95655f_Outlook-cdsq5wju.png" alt="Rex Coaching Logo" class="h-24">
+            <p class="text-lg md:text-xl mt-4 text-gray-300">Your 7-Day Trial Starts Now</p>
+        </header>
+
+        <!-- Grid for the daily program links -->
+        <main class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <!-- Card: Introduction -->
+            <a href="https://youtu.be/wjKcAH7LkDc" target="_blank" rel="noopener noreferrer" class="block bg-gray-900 rounded-lg p-6 border border-gray-800 transition-all duration-300 card-hover">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl font-bold rex-green mr-3">✓</span>
+                    <h2 class="text-xl font-semibold">Introduction</h2>
+                </div>
+                <p class="text-gray-400 mb-4">Welcome to the program! Watch this first to get started on the right foot.</p>
+                <span class="font-semibold rex-green">Watch Now &rarr;</span>
+            </a>
+
+            <!-- Card: Day 1 -->
+            <a href="https://youtu.be/Gv64Py4hh_Q" target="_blank" rel="noopener noreferrer" class="block bg-gray-900 rounded-lg p-6 border border-gray-800 transition-all duration-300 card-hover">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl font-bold rex-green mr-3">1</span>
+                    <h2 class="text-xl font-semibold">Day One</h2>
+                </div>
+                <p class="text-gray-400 mb-4">Lay the foundation for success with your first day's workout and tasks.</p>
+                <span class="font-semibold rex-green">Watch Now &rarr;</span>
+            </a>
+
+            <!-- Card: Day 2 -->
+            <a href="https://youtu.be/Rpc64xjm6O4" target="_blank" rel="noopener noreferrer" class="block bg-gray-900 rounded-lg p-6 border border-gray-800 transition-all duration-300 card-hover">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl font-bold rex-green mr-3">2</span>
+                    <h2 class="text-xl font-semibold">Day Two</h2>
+                </div>
+                <p class="text-gray-400 mb-4">Build on yesterday's progress and start building momentum.</p>
+                <span class="font-semibold rex-green">Watch Now &rarr;</span>
+            </a>
+            
+            <!-- Card: Day 3 -->
+            <a href="https://youtu.be/-UhinGhsv_Q" target="_blank" rel="noopener noreferrer" class="block bg-gray-900 rounded-lg p-6 border border-gray-800 transition-all duration-300 card-hover">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl font-bold rex-green mr-3">3</span>
+                    <h2 class="text-xl font-semibold">Day Three</h2>
+                </div>
+                <p class="text-gray-400 mb-4">Challenge yourself and start locking in new healthy habits.</p>
+                <span class="font-semibold rex-green">Watch Now &rarr;</span>
+            </a>
+
+            <!-- Card: Day 4 -->
+            <a href="https://youtu.be/Yp4RqDpJTBg" target="_blank" rel="noopener noreferrer" class="block bg-gray-900 rounded-lg p-6 border border-gray-800 transition-all duration-300 card-hover">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl font-bold rex-green mr-3">4</span>
+                    <h2 class="text-xl font-semibold">Day Four</h2>
+                </div>
+                <p class="text-gray-400 mb-4">Focus on consistency and push through to the next level.</p>
+                <span class="font-semibold rex-green">Watch Now &rarr;</span>
+            </a>
+
+            <!-- Card: Day 5 -->
+            <a href="https://youtu.be/3dnosNNKqG0" target="_blank" rel="noopener noreferrer" class="block bg-gray-900 rounded-lg p-6 border border-gray-800 transition-all duration-300 card-hover">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl font-bold rex-green mr-3">5</span>
+                    <h2 class="text-xl font-semibold">Day Five</h2>
+                </div>
+                <p class="text-gray-400 mb-4">Feel the changes as your hard work begins to pay off.</p>
+                <span class="font-semibold rex-green">Watch Now &rarr;</span>
+            </a>
+
+            <!-- Card: Day 6 -->
+            <a href="https://youtu.be/C9QRZ_RAP8s" target="_blank" rel="noopener noreferrer" class="block bg-gray-900 rounded-lg p-6 border border-gray-800 transition-all duration-300 card-hover">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl font-bold rex-green mr-3">6</span>
+                    <h2 class="text-xl font-semibold">Day Six</h2>
+                </div>
+                <p class="text-gray-400 mb-4">One last push before you complete your first full week!</p>
+                <span class="font-semibold rex-green">Watch Now &rarr;</span>
+            </a>
+
+            <!-- Card: Day 7 -->
+            <a href="https://youtu.be/ZnZRSSmWg3c" target="_blank" rel="noopener noreferrer" class="block bg-gray-900 rounded-lg p-6 border border-gray-800 transition-all duration-300 card-hover">
+                <div class="flex items-center mb-3">
+                    <span class="text-2xl font-bold rex-green mr-3">7</span>
+                    <h2 class="text-xl font-semibold">Day Seven</h2>
+                </div>
+                <p class="text-gray-400 mb-4">Finish strong, review your progress, and plan what's next.</p>
+                <span class="font-semibold rex-green">Watch Now &rarr;</span>
+            </a>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="text-center mt-16">
+            <p class="text-gray-400">Ready to commit to the full 90-day program? Visit <a href="https://marketing.rexcoaching.com/#offerings" target="_blank" rel="noopener noreferrer" class="rex-green hover:underline">rexcoaching.com</a></p>
+            <p class="text-gray-500 text-sm mt-2">&copy; 2024 Rex Coaching. All Rights Reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
+
